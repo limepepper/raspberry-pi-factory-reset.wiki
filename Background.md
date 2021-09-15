@@ -15,9 +15,9 @@ I/O size (minimum/optimal): 512 bytes / 512 bytes
 Disklabel type: dos
 Disk identifier: 0xf4481065
 
-Device                                 Boot  Start     End Sectors  Size Id Type
-./2021-05-07-raspios-buster-armhf.img1        8192  532479  524288  256M  c W95 FAT32 (LBA)
-./2021-05-07-raspios-buster-armhf.img2      532480 7774207 7241728  3.5G 83 Linux
+Device                                        Boot   Start     End  Sectors  Size   Id    Type
+./2021-05-07-raspios-buster-armhf.img1        8192  532479  524288  256M     c      W95   FAT32 (LBA)
+./2021-05-07-raspios-buster-armhf.img2      532480 7774207 7241728  3.5G     83     Linux
 ```
 
 In order to factory reset the rpi, we would need to replace the contents of the second partition with a fresh copy. Unfortunately a zipped copy of p2 is much larger than the available space on the p1 (boot) partition, so it would have to go somewhere else. (putting it on the network, such as an NFS/smb share is a possibility. but in the case I wanted a stand alone solution)
