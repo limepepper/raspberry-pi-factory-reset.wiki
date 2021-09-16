@@ -9,4 +9,21 @@ These are the prebuilt downloads.
 | Raspberry Pi OS Lite       | 2021-01-11           | [2021-01-11-raspios-buster-armhf-lite](https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v0.1/2021-01-11-raspios-buster-armhf-lite.restore.img.zip)  | 1.22 GB       |
 
 
+## Note
+Desktop images are split into 1GB chunks, due to limitations on size of files in github releases. To use the split archive, download all of the chunks and use the following steps to recreate the full image file.
+
+1. download each of the split files
+
+    `wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v0.1/2021-01-11-raspios-buster-armhf-lite.restore.img.zip`
+
+2. recombine the chunks with the following command:
+
+    `zip -F 2021-05-07-raspios-buster-armhf.restore.img_split.zip  --out 2021-05-07-raspios-buster-armhf.restore.img_combined.zip`
+
+3. unzip the recombined archive
+
+    `unzip ./2021-05-07-raspios-buster-armhf.restore.img_combined.zip`
+
+
+
 
