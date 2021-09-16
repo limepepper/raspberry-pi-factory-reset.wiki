@@ -16,11 +16,13 @@ Desktop images are split into 1GB chunks, due to limitations on size of files in
 1. download each of the split files
 
 
-    `wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.zip`
-    `wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.z01`
-    `wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.z02`
+```
+    wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.zip
+   wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.z01
+    wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.z02
+```
 
-2. unzip the recombined archive:
+2. unzip the archive (unrar tool handles the split archive correctly, unlike zip/unzip):
 
     `unrar 2021-05-07-raspios-buster-armhf.restore.img_split.zip`
 
