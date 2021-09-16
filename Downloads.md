@@ -18,7 +18,7 @@ Desktop images are split into 1GB chunks, due to limitations on size of files in
 
 2. recombine the chunks with the following command:
 
-    `zip -F 2021-05-07-raspios-buster-armhf.restore.img_split.zip  --out 2021-05-07-raspios-buster-armhf.restore.img_combined.zip`
+    `zip -s 0 2021-05-07-raspios-buster-armhf.restore.img_split.zip  --out 2021-05-07-raspios-buster-armhf.restore.img_combined.zip`
 
 3. unzip the recombined archive
 
