@@ -14,8 +14,7 @@ These are the prebuilt downloads.
 
 ### magnet links for torrents
 
-markdown won't display magnet links, so they are using tinyurl to handle the redirect
-
+markdown won't display magnet links, so I am using tinyurl to handle the redirect.
 
 
 ### Desktop images
