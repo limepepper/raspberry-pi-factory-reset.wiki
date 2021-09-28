@@ -2,36 +2,22 @@
 These are the prebuilt downloads.
 
 
-| Description               | Release   | Image              | Size |  BitTorrent magnet |
-|--------------             |-----------|-----------|------------|---------------|
-| Raspberry Pi OS Desktop   | 2021-05-07 |[part1](https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.zip) [part2](https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.z01) [part3](https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.z02) | 1 GB, 1GB, 671 MB        | https://tinyurl.com/5w9z5x8y |
-| Raspberry Pi OS Lite      | 2021-05-07 |[2021-05-07-raspios-buster-armhf-lite](https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.2/2021-05-07-raspios-buster-armhf-lite.restore.img.zip) | 1.22 GB        | https://tinyurl.com/4djxwhmd |
-| Raspberry Pi OS Lite       | 2021-03-04           | [2021-03-04-raspios-buster-armhf-lite](https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v0.1.1/2021-03-04-raspios-buster-armhf-lite.restore.img.zip)  | 1.22 GB       |
-| Raspberry Pi OS Lite       | 2021-01-11           | [2021-01-11-raspios-buster-armhf-lite](https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v0.1/2021-01-11-raspios-buster-armhf-lite.restore.img.zip)  | 1.22 GB       |
+| Description               | Release   | Size |  BitTorrent magnet |
+|--------------             |-----------|-----------|------------|
+| Raspberry Pi OS Desktop   | 2021-05-07 | 2.7 GB   |  magnet:?xt=urn:btih:337cd7f304a899fac979dd36a1fb788cb3343e37&dn=2021-05-07-raspios-buster-armhf.restore.img.zip&tr=udp%3A%2F%2Ftracker.limepepper.co.uk%3A6969 |
+| Raspberry Pi OS Lite      | 2021-05-07 | 1.22 GB  | magnet:?xt=urn:btih:71a8a36c92a96ca3930873c636c7f8d36a43551e&dn=2021-05-07-raspios-buster-armhf.restore.img.zip&tr=udp%3A%2F%2Ftracker.limepepper.co.uk%3A6969 |
+| Raspberry Pi OS Lite      | 2021-03-04 | 1.22 GB  | magnet:?xt=urn:btih:f74fd8b61988f5ea3751d3ae04a964d90c907340&dn=2021-03-04-raspios-buster-armhf-lite.restore.img.zip&tr=udp%3A%2F%2Ftracker.limepepper.co.uk%3A6969 |
+| Raspberry Pi OS Lite      | 2021-01-11 | 1.22 GB  | https://tinyurl.com/4djxwhmd |
 
 
 ## Notes
 
 ### magnet links for torrents
 
-markdown won't display magnet links, so I am using tinyurl to handle the redirect.
+markdown won't display magnet links, so you have to copy and paste it into your bittorrent client which should recognise it as a url
 
 
-### Desktop images
-Desktop images are split into 1GB chunks, due to limitations on size of files in github releases. To use the split archive, download all of the chunks and use the following steps to recreate the full image file.
 
-1. download each of the split files
-
-
-```
-    wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.zip
-   wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.z01
-    wget https://github.com/limepepper/raspberry-pi-factory-reset/releases/download/v1.1.3/2021-05-07-raspios-buster-armhf.restore.img_split.z02
-```
-
-2. unzip the archive (unar tool handles the split archive correctly, unlike zip/unzip):
-
-    `unar 2021-05-07-raspios-buster-armhf.restore.img_split.zip`
 
 
 
