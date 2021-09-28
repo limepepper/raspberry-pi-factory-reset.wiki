@@ -23,7 +23,8 @@ To work around this, the tool supports providing an alternative source for the r
 3. Execute the script which modifies the image, but provide the `-l` option 
 
 ```
-$ sudo ./create-factory-reset -a -s -i 2021-01-11-raspios-buster-armhf.img -l 2021-01-11-raspios-buster-armhf-lite.img
+$ sudo ./create-factory-reset -a -s -i 2021-01-11-raspios-buster-armhf.img \
+        -l 2021-01-11-raspios-buster-armhf-lite.img
 ```
 
 4. This will produce a new image with  `restore` suffix;
