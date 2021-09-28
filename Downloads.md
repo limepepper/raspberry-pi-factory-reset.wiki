@@ -1,6 +1,11 @@
 
+## Downloads
+
 These are the prebuilt downloads. Unfortunately github doesn't support such large files as a "release", so they are provided via bittorrent.
 
+### magnet links for torrents
+
+Also github markdown won't display magnet links, so you have to copy and paste it into your bittorrent client which should recognise it as a url
 
 | Description               | Release   | Size |  BitTorrent magnet |
 |--------------             |-----------|-----------|------------|
@@ -12,9 +17,7 @@ These are the prebuilt downloads. Unfortunately github doesn't support such larg
 
 ## Notes
 
-### magnet links for torrents
 
-markdown won't display magnet links, so you have to copy and paste it into your bittorrent client which should recognise it as a url
 
 
 
