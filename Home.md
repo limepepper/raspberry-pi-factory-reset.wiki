@@ -19,6 +19,6 @@ The default Pi OS image looks like the following:
 This is a disk image with 2 partitions. The first is a vfat partition which gets mounted on `/boot` and a bit ext4 filesystem which gets mounted on `/`
 
 
-
+![](https://docs.google.com/drawings/d/e/2PACX-1vTjgqC6GNGPtbkNbgiPta5_1JZzHoV67hAQMRksY6oE0B05Vh3khwpYffgb5mTzXnLfOYgLez1yZNgx/pub?w=480&h=360)
 
 
