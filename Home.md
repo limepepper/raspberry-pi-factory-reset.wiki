@@ -23,6 +23,10 @@ The typical flash and boot process goes like this:
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vTjgqC6GNGPtbkNbgiPta5_1JZzHoV67hAQMRksY6oE0B05Vh3khwpYffgb5mTzXnLfOYgLez1yZNgx/pub?w=960&h=720)
 
+The basic idea for recovery partitions is something like this
+
+![](https://docs.google.com/drawings/d/e/2PACX-1vQ_BWSkRUUVZ5TG9q2UfD4dCQ3evbhE6D2XzsUI6O3HZ01o9noZY85n6DL7R2JrzkO5KnxhAIDoBx46/pub?w=914&h=406)
+
 the initial attempt at the reset script added a recovery partition after the root partition in the unpartitioned space, this works for the simple case, but if you actually want to use all the empty space, it's not a good solution
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vQVloGBsi4RXEsdK3EuAvjdkwl1e2cvWXn4wbQ_MKcExQMq-PDdTmnBqovnHRp5FN7WmWJgtyUwqjg5/pub?w=960&h=720)
