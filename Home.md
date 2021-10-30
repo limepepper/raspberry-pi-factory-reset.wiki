@@ -35,4 +35,6 @@ So we put the recovery partition in before the root partition
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vS-JVaDPULR-ol5mCcxH0XGW8CmV9WdhvG1jdRzkZPcfJIJGOhclZNpHojKcRoam5wonNJruc42lk4M/pub?w=914&h=406)
 
+The script now has to calculate how much space is available on what is being used as the recovery partition, and if necessary expand it to make space of the zipped root=/ partition. This is fairly simple for smaller images, you can just pad it would with a generous amount. However it becomes complicated when dealing with "Full" and "Desktop" images
 
+![](https://docs.google.com/drawings/d/e/2PACX-1vRKPmA2t5D3al329Hq_Cm_56VsK_EDr3B0T_alnKVEhYPKd1Z8tl0unmitow0fcBhes-b-1eMpLp7_H/pub?w=914&h=406)
