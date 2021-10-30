@@ -19,9 +19,11 @@ The default Pi OS image looks like the following:
 
 This is a disk image with 2 partitions. The first is a vfat partition which gets mounted on `/boot` and a bigger ext4 filesystem which gets mounted on `/`
 
+The typical flash and boot process goes like this:
+
 ![](https://docs.google.com/drawings/d/e/2PACX-1vTjgqC6GNGPtbkNbgiPta5_1JZzHoV67hAQMRksY6oE0B05Vh3khwpYffgb5mTzXnLfOYgLez1yZNgx/pub?w=960&h=720)
 
-the initial attempt at this works for the simple case, but if you actually want to use all the empty space, its not a good solution
+the initial attempt at the reset script added a recovery partition after the root partition in the unpartitioned space, this works for the simple case, but if you actually want to use all the empty space, it's not a good solution
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vQVloGBsi4RXEsdK3EuAvjdkwl1e2cvWXn4wbQ_MKcExQMq-PDdTmnBqovnHRp5FN7WmWJgtyUwqjg5/pub?w=960&h=720)
 
