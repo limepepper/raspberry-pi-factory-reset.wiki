@@ -16,9 +16,13 @@ The default Pi OS image looks like the following:
     ./sources/2021-05-07-raspios-buster-armhf.img1        8192  532479  524288  256M  c W95 FAT32 (LBA)
     ./sources/2021-05-07-raspios-buster-armhf.img2      532480 7774207 7241728  3.5G 83 Linux
 
-This is a disk image with 2 partitions. The first is a vfat partition which gets mounted on `/boot` and a bit ext4 filesystem which gets mounted on `/`
 
+This is a disk image with 2 partitions. The first is a vfat partition which gets mounted on `/boot` and a bigger ext4 filesystem which gets mounted on `/`
 
-![](https://docs.google.com/drawings/d/e/2PACX-1vTjgqC6GNGPtbkNbgiPta5_1JZzHoV67hAQMRksY6oE0B05Vh3khwpYffgb5mTzXnLfOYgLez1yZNgx/pub?w=480&h=360)
+![](https://docs.google.com/drawings/d/e/2PACX-1vTjgqC6GNGPtbkNbgiPta5_1JZzHoV67hAQMRksY6oE0B05Vh3khwpYffgb5mTzXnLfOYgLez1yZNgx/pub?w=960&h=720)
+
+the initial attempt at this works for the simple case, but if you actually want to use all the empty space, its not a good solution
+
+![](https://docs.google.com/drawings/d/e/2PACX-1vQVloGBsi4RXEsdK3EuAvjdkwl1e2cvWXn4wbQ_MKcExQMq-PDdTmnBqovnHRp5FN7WmWJgtyUwqjg5/pub?w=960&h=720)
 
 
