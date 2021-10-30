@@ -31,4 +31,8 @@ the initial attempt at the reset script added a recovery partition after the roo
 
 ![](https://docs.google.com/drawings/d/e/2PACX-1vQVloGBsi4RXEsdK3EuAvjdkwl1e2cvWXn4wbQ_MKcExQMq-PDdTmnBqovnHRp5FN7WmWJgtyUwqjg5/pub?w=960&h=720)
 
+So we put the recovery partition in before the root partition
+
+![](https://docs.google.com/drawings/d/e/2PACX-1vS-JVaDPULR-ol5mCcxH0XGW8CmV9WdhvG1jdRzkZPcfJIJGOhclZNpHojKcRoam5wonNJruc42lk4M/pub?w=914&h=406)
+
 
