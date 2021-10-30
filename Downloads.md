@@ -1,4 +1,4 @@
-These downloads are possibly out of date.
+(please open a ticket if you have any issues flashing or resetting these images)
 
 ## Downloads
 
