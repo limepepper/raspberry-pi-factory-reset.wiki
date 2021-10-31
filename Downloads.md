@@ -10,7 +10,7 @@ Also github markdown won't display magnet links, so you have to copy and paste i
 
 | Description               | Release   | Size | magnet |
 |--------------             |-----------|-----------|-------|
-| Pi OS Lite      | 2021-05-07 | 1.22 GB  | magnet:?xt=urn:btih:8035c17cc0a3b659c0f0946a083099d59ca1126d&dn=2021-05-07-raspios-buster-armhf-lite.restore.img.zip&tr=udp%3A%2F%2Ftracker.limepepper.co.uk%3A6969%2Fannounce |
+| Pi OS Lite      | 2021-05-07 | 1.22 GB  | magnet:?xt=urn:btih:47381ca19ff565c3f0a0aba1e3bf20c39260fe67&dn=2021-05-07-raspios-buster-armhf-lite.restore.img.zip&tr=udp%3A%2F%2Ftracker.limepepper.co.uk%3A6969%2Fannounce |
 | Pi OS Desktop   | 2021-05-07 | 2.66 GB   | magnet:?xt=urn:btih:91b3105f262d4372676d3b51510d3be4ac5cb112&dn=2021-05-07-raspios-buster-armhf.restore.img.zip&tr=udp%3A%2F%2Ftracker.limepepper.co.uk%3A6969%2Fannounce |
 
 
