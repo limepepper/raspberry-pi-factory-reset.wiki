@@ -33,7 +33,7 @@ $ chmod +x create-factory-reset
 4. Execute the script which modifies the image:
 
 ```
-$ sudo ./create-factory-reset -i 2021-03-04-raspios-buster-armhf-lite.img -a -s
+$ sudo ./create-factory-reset -i 2021-03-04-raspios-buster-armhf-lite.img -a
 ```
 
 5. This will produce a new image with  `restore` suffix like so;
