@@ -1,3 +1,7 @@
+> :warning: **This code was originally developed for a project back in 2018/2019**: I'm no longer actively working with rPi on a day to day basis, so I won't be adding features, and will only fix bugs if I get the time. If someone wants to take over the project with a fork, I'd be happy to point users to it!
+
+> :warning: **Please use the ideas here as a reference**: but it isn't going to be kept up to date.
+
 Background to making a raspberry pi reset tool.
 
 A common technique for providing for rescue of filesystem or OS level issues is to provide an alternative bootable partition, which can be used to repair a failed (or otherwise messed up) situation. For example my Dell laptop has a rescue partition which can be used to restore the laptop to a factory state. This sort of thing inspired me to come up with a similar technique for resetting a raspberry pi.
